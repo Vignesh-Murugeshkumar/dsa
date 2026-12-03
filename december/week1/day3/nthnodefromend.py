@@ -33,7 +33,7 @@ def build_linked_list(arr):
     return head
 
 
-arr = [1, 2, 3, 4, 5]
+arr = [1, 2, 3, 4,7,9,8, 5]
 head = build_linked_list(arr)
 n = 2
 node = nthelementfromend(head, n)
