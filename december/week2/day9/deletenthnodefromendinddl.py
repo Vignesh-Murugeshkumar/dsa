@@ -27,9 +27,6 @@ def deletenodefromend(head,n):
                 temp.prev.next=temp.next
             else:
                 head=temp.next
-            if temp.next is not None:
-                temp.next.prev=temp.prev
-            break
         else:
             temp=temp.next
         count-=1
