@@ -23,8 +23,6 @@ def insertatposition(head,pos,data):
     newNode.prev=temp
     if temp.next is not None:
         temp.next.prev=newNode
-    temp.next=newNode
-    return head
 def display(head):
     temp=head
     while temp is not None:
